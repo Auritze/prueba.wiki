@@ -19,6 +19,9 @@ void setup ()  ```cpp bidez
 void setup ()
 ```
 
+![Arduino](https://github.com/Auritze/prueba/blob/master/irudiak/descarga%20(1).jpg)
 
-
-
+https://github.com/Auritze/prueba/blob/master/irudiak/descarga%20(2).jpg
+![Arduino](https://github.com/Auritze/prueba/blob/master/irudiak/descarga%20(1).jpg)
+![Arduino](https://github.com/Auritze/prueba/blob/master/irudiak/descarga%20(1).jpg)
+![Arduino](https://github.com/Auritze/prueba/blob/master/irudiak/descarga%20(1).jpg)
