@@ -4,7 +4,15 @@
 
 Testu normala
 
-
+{|width="300px" align="center" style="border: 1px solid grey;" cellpadding="0" cellspacing="0"
+|-
+|style="border: 1px  solid grey;" cellpadding="0" cellspacing="0" align="center"|Fila 1, columna 1
+|style="border: 1px  solid grey;" cellpadding="0" cellspacing="0" align="center"|Fila 1, columna 2
+|-
+|style="border: 1px solid grey;" cellpadding="0" cellspacing="0" align="center"|Fila 2, columna 1
+|style="border: 1px solid grey;" cellpadding="0" cellspacing="0" align="center"|Fila 2, columna 2 
+|-
+|}
 
 > arduino programa (< elementuaz)
 
